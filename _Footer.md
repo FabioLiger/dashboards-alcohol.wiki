@@ -1,0 +1,1 @@
+**Deixa Comigo Bebidas · Divisão Nitro** — documentação do painel *Consumo Global de Bebidas Alcoólicas* · [Início](Home) · [Repositório](https://github.com/FabioLiger/dashboards-alcohol) · Commit de referência `d1b4f7a`
